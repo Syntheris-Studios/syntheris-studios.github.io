@@ -24,6 +24,7 @@ All paths are relative to `https://www.syntheris-studios.com`.
 | `/portfolio-collections/my-portfolio/project-title-6` | `/` | Visions of the Future dropped |
 | `/book-online` | `/contact/` | No bookings |
 | `/portfolio-collections/my-portfolio/project-title-5` | — | No redirect: already 404 on Wix since Nov 16 (King Conan stays unpublished) |
+| `/shop`, `/all-products`, `/category/all-products` | `/` | Added Dec 8, 2026: Google sitelinks still showed the old Wix "All Products" store page, which 404'd (the store URL never made the Nov 22 sitemap capture, so all three candidate paths are stubbed) |
 
 ### Blog posts (8)
 
